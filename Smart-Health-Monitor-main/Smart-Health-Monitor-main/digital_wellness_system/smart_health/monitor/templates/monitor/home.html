@@ -70,7 +70,7 @@
         /* ================= NAVBAR ================= */
         .navbar {
             background: var(--nav-gradient);
-            padding: 15px 40px;
+            padding: 10px 20px;
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -181,12 +181,12 @@
             flex-direction: column;
             justify-content: center;
             align-items: center;
-            background: linear-gradient(135deg, rgba(245, 158, 11, 0.1), rgba(249, 115, 22, 0.1), rgba(56, 189, 248, 0.1));
-            background-size: 400% 400%;
+            /* background: rgba(255, 255, 255, 0.182);
+            background-size: 400% 400%; */
             animation: gradientShift 8s ease infinite;
         }
 
-        .hero::before {
+        /* .hero::before {
             content: '';
             position: absolute;
             top: 0;
@@ -196,7 +196,7 @@
             background: radial-gradient(circle at 20% 80%, rgba(245, 158, 11, 0.1) 0%, transparent 50%),
                         radial-gradient(circle at 80% 20%, rgba(56, 189, 248, 0.1) 0%, transparent 50%);
             animation: float 6s ease-in-out infinite;
-        }
+        } */
 
         .hero h1,
         .hero p {
@@ -209,7 +209,7 @@
             font-size: 2.2em;
             margin-bottom: 10px;
             animation: fadeInUp 1s ease-out, glow 2s ease-in-out infinite alternate;
-            background: linear-gradient(45deg, #f59e0b, #f97316, #38bdf8);
+            background: #f59e0b;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
@@ -218,7 +218,7 @@
 
         .hero p {
             font-size: 0.95em;
-            color: var(--text-sub);
+            color: #8c8c8c;
             max-width: 750px;
             margin: auto;
             animation: fadeInUp 1s ease-out 0.5s both;
@@ -275,7 +275,7 @@
 
         .container {
             max-width: 1000px;
-            width: 55%;
+            width: 50%;
             background: var(--bg-card);
             padding: 25px;
             border-radius: 24px;
@@ -289,12 +289,12 @@
 
         .section h2 {
             margin-bottom: 8px;
-            color: var(--accent);
+            color: #939393;
             font-size: 1.3em;
         }
 
         .section p {
-            color: var(--text-sub);
+           x color: var(--text-sub);
             line-height: 1.5;
             font-size: 0.9em;
         }
@@ -351,7 +351,7 @@
             <a href="weekend.html">Weekend Mode</a>
             <a href="history.html">History</a> -->
             <a href="{% url 'home_page' %}">Home</a>
-            <a href="{% url 'weekday_page' %}">Weekday Mode</a
+            <a href="{% url 'weekday_page' %}">Weekday Mode</a>
             <a href="{% url 'weekend_page' %}">Weekend Mode</a>
             <a href="{% url 'combined_history' %}">History</a>
 
@@ -408,7 +408,7 @@
             <p><strong>© 2025 Smart Health Monitor</strong></p>
         </div>
         <div class="footer-center">
-            <p><strong>Support:</strong> somavashista@gmail.com</p>
+            <p><strong>Support:</strong> support@shm.com</p>
         </div>
         <div class="footer-right">
             <p><strong>Team:</strong> Abhay Pratap | Abhijeet | Adyasha Biswal | Ritabrata Karmakar | Aryan Bakhda |
@@ -439,9 +439,9 @@
 
         // Dynamic feature demonstration
         const features = [
-            "I am your personal <strong>Digital Wellness Companion</strong> 💻❤️, helping you maintain posture, focus, mindfulness, and balance — whether you’re working hard or unwinding through yoga.",
+            "I am your personal <strong>Digital Wellness Companion</strong> 🖥️❤️, helping you maintain posture, focus, mindfulness, and balance — whether you’re working hard or unwinding through yoga.",
             "Monitoring your <strong>posture</strong> in real-time 🪑 to prevent strain and improve your health.",
-            "Detecting <strong>eye fatigue</strong> 👀 and blink rates to ensure you stay alert and focused.",
+            "Detecting <strong>eye fatigue</strong>👀 and blink rates to ensure you stay alert and focused.",
             "Guiding you through <strong>yoga sessions</strong> 🧘‍♀️ with computer vision for perfect alignment.",
             "Tracking <strong>work sessions</strong> ⏰ and wellness patterns to build healthier habits."
         ];

@@ -421,13 +421,13 @@
 
             <!-- TAB BUTTONS -->
             <div class="tab-buttons">
-                <button class="tab-btn active" onclick="showTab('weekday')">💼 Weekday Sessions</button>
-                <button class="tab-btn" onclick="showTab('weekend')">🧘 Weekend Sessions</button>
+                <button class="tab-btn active" onclick="showTab('weekday')">Weekday Sessions</button>
+                <button class="tab-btn" onclick="showTab('weekend')">Weekend Sessions</button>
             </div>
 
             <!-- WEEKDAY TAB -->
             <div id="weekday" class="tab-content active">
-                <h2 class="heading">💼 Weekday Session History</h2>
+                <h2 class="heading">Weekday Session History</h2>
                 {% if weekday_sessions %}
                     <!-- Statistics Summary -->
                     <div class="stats-summary">
@@ -490,7 +490,7 @@
 
             <!-- WEEKEND TAB -->
             <div id="weekend" class="tab-content">
-                <h2 class="heading">🧘 Yoga Session History</h2>
+                <h2 class="heading">Yoga Session History</h2>
                 {% if weekend_sessions %}
                     <div class="table-container">
                         <table>
@@ -498,7 +498,7 @@
                                 <tr>
                                     <th>Date</th>
                                     <th>Duration (seconds)</th>
-                                    <th>Duration (minutes)</th>
+                                    <!-- <th>Duration (minutes)</th> -->
                                 </tr>
                             </thead>
                             <tbody>
@@ -506,7 +506,7 @@
                                 <tr>
                                     <td>{{ s.date|date:"M d, Y - g:i A" }}</td>
                                     <td>{{ s.duration }} sec</td>
-                                    <td>{{ s.duration_minutes }} min</td>
+                                    <!-- <td>{{ s.duration_minutes }} min</td> -->
                                 </tr>
                                 {% endfor %}
                             </tbody>
@@ -514,7 +514,7 @@
                     </div>
                 {% else %}
                 <div class="no-data">
-                    <p>🧘 No yoga sessions recorded yet.</p>
+                    <p>No yoga sessions recorded yet.</p>
                     <p>Start your first yoga session for relaxation!</p>
                 </div>
                 {% endif %}
@@ -529,7 +529,7 @@
             <p><strong>© 2025 Smart Health Monitor</strong></p>
         </div>
         <div class="footer-center">
-            <p><strong>Support:</strong> somavashista@gmail.com</p>
+            <p><strong>Support:</strong> support@shm.com</p>
         </div>
         <div class="footer-right">
             <p><strong>Team:</strong> Abhay Pratap | Abhijeet | Adyasha Biswal | Ritabrata Karmakar | Aryan Bakhda | Soma Vashista</p>

@@ -72,7 +72,7 @@ class WeekdayCamera(VideoCamera):
         # -------- Blink / Drowsy --------
         self.EAR_THRESHOLD = 0.23
         self.EYE_CLOSED_FRAMES = 3
-        self.DROWSY_TIME = 10
+        self.DROWSY_TIME = 5
 
         self.frames_closed = 0
         self.blink_count = 0
@@ -82,7 +82,7 @@ class WeekdayCamera(VideoCamera):
 
         self.blink_times = deque()
         self.BLINK_RATE_THRESHOLD = 15
-        self.BLINK_ALERT_DELAY = 120
+        self.BLINK_ALERT_DELAY = 10
         self.low_blink_start = None
         self.blink_rate_alert = False
 
@@ -103,7 +103,7 @@ class WeekdayCamera(VideoCamera):
         self.samples = 0
 
         self.bad_posture_start = None
-        self.POSTURE_SOUND_DELAY = 120
+        self.POSTURE_SOUND_DELAY = 5
         self.posture_alert = False
         
         # -------- Session Tracking --------
@@ -229,7 +229,7 @@ class WeekdayCamera(VideoCamera):
             else:
                 # Check posture only after baseline is ready
                 if eye_dist < self.base_eye_dist * self.DISTANCE_CLOSE_FACTOR:
-                    status, color, bad = "TOO CLOSE", (0,0,255), True
+                    status, color, bad = "TOO FAR FROM SCREEN", (0,0,255), True
                 elif tilt > 10 and tilt < 170:  # Ignore extreme angles
                     status, color, bad = "HEAD TILTED", (255,0,255), True
                 elif shoulder_mid > self.base_shoulder_mid + 20:

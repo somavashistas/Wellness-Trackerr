@@ -88,26 +88,84 @@ class WeekendCamera(VideoCamera):
                                              landmarks[L.RIGHT_HIP.value],
                                              landmarks[L.RIGHT_KNEE.value])
 
-        # -------- Virabhadrasana II or T Pose --------
-        if 165 < left_elbow_angle < 195 and 165 < right_elbow_angle < 195:
-            if 80 < left_shoulder_angle < 110 and 80 < right_shoulder_angle < 110:
-                if 165 < left_knee_angle < 195 or 165 < right_knee_angle < 195:
-                    if 90 < left_knee_angle < 120 or 90 < right_knee_angle < 120:
-                        label = "Virabhadrasana II"
-                        print("Virabhadrasana II Detected")
+        # # -------- Virabhadrasana II or T Pose --------
+        # if 165 < left_elbow_angle < 195 and 165 < right_elbow_angle < 195:
+        #     if 80 < left_shoulder_angle < 110 and 80 < right_shoulder_angle < 110:
+        #         if 165 < left_knee_angle < 195 or 165 < right_knee_angle < 195:
+        #             if 90 < left_knee_angle < 120 or 90 < right_knee_angle < 120:
+        #                 label = "Virabhadrasana II"
+        #                 print("Virabhadrasana II Detected")
 
-                if 160 < left_knee_angle < 195 and 160 < right_knee_angle < 195:
+        #         if 160 < left_knee_angle < 195 and 160 < right_knee_angle < 195:
+        #             label = "T Pose"
+
+        # # -------- Vrikshasana (Tree Pose) --------
+        # if 165 < left_knee_angle < 195 or 165 < right_knee_angle < 195:
+        #     if 315 < left_knee_angle < 335 or 25 < right_knee_angle < 45:
+        #         label = "Vrikshasana"
+
+        # # -------- Adho Mukha Svanasana (Downward Dog) --------
+        # if 165 < left_elbow_angle < 195 and 165 < right_elbow_angle < 195:
+        #     if 165 < left_knee_angle < 195 and 165 < right_knee_angle < 195:
+        #         if 60 < left_hip_angle < 120 and 60 < right_hip_angle < 120:
+
+        #             left_wrist_y = landmarks[L.LEFT_WRIST.value][1]
+        #             left_ankle_y = landmarks[L.LEFT_ANKLE.value][1]
+        #             right_wrist_y = landmarks[L.RIGHT_WRIST.value][1]
+        #             right_ankle_y = landmarks[L.RIGHT_ANKLE.value][1]
+
+        #             if left_wrist_y > left_ankle_y or right_wrist_y > right_ankle_y:
+        #                 label = "Adho Mukha Svanasana"
+
+        # # -------- Uttanasana (Forward Bend) --------
+        # if 165 < left_knee_angle < 195 and 165 < right_knee_angle < 195:
+        #     if 20 < left_hip_angle < 60 and 20 < right_hip_angle < 60:
+
+        #         left_wrist_y = landmarks[L.LEFT_WRIST.value][1]
+        #         left_ankle_y = landmarks[L.LEFT_ANKLE.value][1]
+        #         right_wrist_y = landmarks[L.RIGHT_WRIST.value][1]
+        #         right_ankle_y = landmarks[L.RIGHT_ANKLE.value][1]
+
+        #         if abs(left_wrist_y - left_ankle_y) < 50 or abs(right_wrist_y - right_ankle_y) < 50:
+        #             label = "Uttanasana"
+
+        # # -------- Utkatasana (Chair Pose) --------
+        # if 80 < left_knee_angle < 120 and 80 < right_knee_angle < 120:
+        #     if 80 < left_hip_angle < 120 and 80 < right_hip_angle < 120:
+        #         if 160 < left_shoulder_angle < 200 and 160 < right_shoulder_angle < 200:
+        #             if 165 < left_elbow_angle < 195 and 165 < right_elbow_angle < 195:
+        #                 label = "Utkatasana"
+
+        # # -------- Urdhva Hastasana (Raised Hands Pose) --------
+        # if 165 < left_knee_angle < 195 and 165 < right_knee_angle < 195:
+        #     if 160 < left_hip_angle < 195 and 160 < right_hip_angle < 195:
+        #         if 160 < left_shoulder_angle < 200 and 160 < right_shoulder_angle < 200:
+        #             if 165 < left_elbow_angle < 195 and 165 < right_elbow_angle < 195:
+        #                 label = "Urdhva Hastasana"
+        # -------- Virabhadrasana II or T Pose --------
+        if 150 < left_elbow_angle < 210 and 150 < right_elbow_angle < 210:
+            if 70 < left_shoulder_angle < 130 and 70 < right_shoulder_angle < 130:
+
+                # Warrior II (one knee bent)
+                if (80 < left_knee_angle < 140) or (80 < right_knee_angle < 140):
+                    label = "Virabhadrasana II"
+                    print("Virabhadrasana II Detected")
+
+                # T Pose (both legs straight)
+                if 150 < left_knee_angle < 210 and 150 < right_knee_angle < 210:
                     label = "T Pose"
 
+
         # -------- Vrikshasana (Tree Pose) --------
-        if 165 < left_knee_angle < 195 or 165 < right_knee_angle < 195:
-            if 315 < left_knee_angle < 335 or 25 < right_knee_angle < 45:
+        if (150 < left_knee_angle < 210) or (150 < right_knee_angle < 210):
+            if (300 < left_knee_angle < 350) or (10 < right_knee_angle < 60):
                 label = "Vrikshasana"
 
+
         # -------- Adho Mukha Svanasana (Downward Dog) --------
-        if 165 < left_elbow_angle < 195 and 165 < right_elbow_angle < 195:
-            if 165 < left_knee_angle < 195 and 165 < right_knee_angle < 195:
-                if 60 < left_hip_angle < 120 and 60 < right_hip_angle < 120:
+        if 150 < left_elbow_angle < 210 and 150 < right_elbow_angle < 210:
+            if 150 < left_knee_angle < 210 and 150 < right_knee_angle < 210:
+                if 45 < left_hip_angle < 135 and 45 < right_hip_angle < 135:
 
                     left_wrist_y = landmarks[L.LEFT_WRIST.value][1]
                     left_ankle_y = landmarks[L.LEFT_ANKLE.value][1]
@@ -117,33 +175,38 @@ class WeekendCamera(VideoCamera):
                     if left_wrist_y > left_ankle_y or right_wrist_y > right_ankle_y:
                         label = "Adho Mukha Svanasana"
 
+
         # -------- Uttanasana (Forward Bend) --------
-        if 165 < left_knee_angle < 195 and 165 < right_knee_angle < 195:
-            if 20 < left_hip_angle < 60 and 20 < right_hip_angle < 60:
+        if 150 < left_knee_angle < 210 and 150 < right_knee_angle < 210:
+            if 15 < left_hip_angle < 75 and 15 < right_hip_angle < 75:
 
                 left_wrist_y = landmarks[L.LEFT_WRIST.value][1]
                 left_ankle_y = landmarks[L.LEFT_ANKLE.value][1]
                 right_wrist_y = landmarks[L.RIGHT_WRIST.value][1]
                 right_ankle_y = landmarks[L.RIGHT_ANKLE.value][1]
 
-                if abs(left_wrist_y - left_ankle_y) < 50 or abs(right_wrist_y - right_ankle_y) < 50:
+                if abs(left_wrist_y - left_ankle_y) < 80 or abs(right_wrist_y - right_ankle_y) < 80:
                     label = "Uttanasana"
 
+
         # -------- Utkatasana (Chair Pose) --------
-        if 80 < left_knee_angle < 120 and 80 < right_knee_angle < 120:
-            if 80 < left_hip_angle < 120 and 80 < right_hip_angle < 120:
-                if 160 < left_shoulder_angle < 200 and 160 < right_shoulder_angle < 200:
-                    if 165 < left_elbow_angle < 195 and 165 < right_elbow_angle < 195:
+        if 70 < left_knee_angle < 140 and 70 < right_knee_angle < 140:
+            if 70 < left_hip_angle < 140 and 70 < right_hip_angle < 140:
+                if 140 < left_shoulder_angle < 220 and 140 < right_shoulder_angle < 220:
+                    if 150 < left_elbow_angle < 210 and 150 < right_elbow_angle < 210:
                         label = "Utkatasana"
 
+
         # -------- Urdhva Hastasana (Raised Hands Pose) --------
-        if 165 < left_knee_angle < 195 and 165 < right_knee_angle < 195:
-            if 160 < left_hip_angle < 195 and 160 < right_hip_angle < 195:
-                if 160 < left_shoulder_angle < 200 and 160 < right_shoulder_angle < 200:
-                    if 165 < left_elbow_angle < 195 and 165 < right_elbow_angle < 195:
+        if 150 < left_knee_angle < 210 and 150 < right_knee_angle < 210:
+            if 140 < left_hip_angle < 210 and 140 < right_hip_angle < 210:
+                if 140 < left_shoulder_angle < 220 and 140 < right_shoulder_angle < 220:
+                    if 150 < left_elbow_angle < 210 and 150 < right_elbow_angle < 210:
                         label = "Urdhva Hastasana"
+        
 
         return label
+
 
     # ---------- GENERATE CAMERA FRAME ----------
     def get_frame(self):

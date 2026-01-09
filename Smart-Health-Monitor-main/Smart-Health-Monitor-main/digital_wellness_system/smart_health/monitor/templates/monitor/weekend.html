@@ -14,77 +14,77 @@
         tpose: {
             name: "T-Pose",
             benefits: [
-                "🫁 Improves lung capacity and breathing",
-                "💪 Strengthens shoulders and arms",
-                "🦴 Improves posture and spinal alignment",
-                "🧠 Reduces stress and anxiety",
-                "🔥 Boosts metabolism and energy"
+                "➤ Improves lung capacity and breathing",
+                "➤ Strengthens shoulders and arms",
+                "➤ Improves posture and spinal alignment",
+                "➤ Reduces stress and anxiety",
+                "➤ Boosts metabolism and energy"
             ],
             color: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
         },
         warrior2: {
             name: "Warrior II",
             benefits: [
-                "🦵 Strengthens legs and ankles",
-                "🫀 Improves circulation and heart health",
-                "🧘‍♀️ Builds mental focus and concentration",
-                "🔄 Increases hip flexibility",
-                "⚡ Boosts confidence and inner strength"
+                "➤ Strengthens legs and ankles",
+                "➤ Improves circulation and heart health",
+                "➤ Builds mental focus and concentration",
+                "➤ Increases hip flexibility",
+                "➤ Boosts confidence and inner strength"
             ],
             color: "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)"
         },
         tree: {
             name: "Tree Pose",
             benefits: [
-                "⚖️ Improves balance and coordination",
-                "🦵 Strengthens calves and ankles",
-                "🧘‍♂️ Enhances mental clarity and focus",
-                "🌿 Connects with nature and grounding",
-                "🦴 Improves posture and spinal health"
+                "➤ Improves balance and coordination",
+                "➤ Strengthens calves and ankles",
+                "➤ Enhances mental clarity and focus",
+                "➤ Connects with nature and grounding",
+                "➤ Improves posture and spinal health"
             ],
             color: "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)"
         },
         downwardDog: {
             name: "Downward Dog",
             benefits: [
-                "🦵 Strengthens arms, legs, and core",
-                "🩸 Improves blood circulation",
-                "🧘‍♀️ Relieves stress and calms the mind",
-                "🔄 Increases flexibility in hamstrings",
-                "🦴 Lengthens and strengthens the spine"
+                "➤ Strengthens arms, legs, and core",
+                "➤ Improves blood circulation",
+                "➤ Relieves stress and calms the mind",
+                "➤ Increases flexibility in hamstrings",
+                "➤ Lengthens and strengthens the spine"
             ],
             color: "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)"
         },
         uttanasana: {
             name: "Forward Bend",
             benefits: [
-                "🧠 Calms the nervous system",
-                "🦵 Stretches hamstrings and calves",
-                "🫁 Improves digestion and metabolism",
-                "💆 Relieves tension in neck and shoulders",
-                "🩸 Increases blood flow to the brain"
+                "➤ Calms the nervous system",
+                "➤ Stretches hamstrings and calves",
+                "➤ Improves digestion and metabolism",
+                "➤ Relieves tension in neck and shoulders",
+                "➤ Increases blood flow to the brain"
             ],
             color: "linear-gradient(135deg, #fa709a 0%, #fee140 100%)"
         },
         chair: {
             name: "Chair Pose",
             benefits: [
-                "🦵 Strengthens thighs and glutes",
-                "🔥 Boosts metabolism and burns calories",
-                "🦴 Improves posture and spinal alignment",
-                "🧘‍♂️ Builds mental resilience",
-                "⚡ Increases overall body strength"
+                "➤ Strengthens thighs and glutes",
+                "➤ Boosts metabolism and burns calories",
+                "➤ Improves posture and spinal alignment",
+                "➤ Builds mental resilience",
+                "➤ Increases overall body strength"
             ],
             color: "linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)"
         },
         raisedHands: {
             name: "Raised Hands Pose",
             benefits: [
-                "🫁 Expands lung capacity and improves breathing",
-                "🦴 Lengthens the spine and improves posture",
-                "💪 Strengthens shoulders and arms",
-                "🧠 Energizes the body and mind",
-                "🌞 Promotes feelings of openness and freedom"
+                "➤ Expands lung capacity and improves breathing",
+                "➤ Lengthens the spine and improves posture",
+                "➤ Strengthens shoulders and arms",
+                "➤ Energizes the body and mind",
+                "➤ Promotes feelings of openness and freedom"
             ],
             color: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
         }
@@ -115,7 +115,7 @@
                         <h3 style="margin: 0; font-size: 1.5em; text-shadow: 0 2px 4px rgba(0,0,0,0.3);">${poseData.name}</h3>
                     </div>
                     <div class="pose-benefits-content" style="background: rgba(255,255,255,0.95); padding: 20px; border-radius: 0 0 10px 10px;">
-                        <h4 style="color: #333; margin-bottom: 15px; text-align: center;">✨ Benefits ✨</h4>
+                        <h4 style="color: #333; margin-bottom: 15px; text-align: center;">✨ Benefits</h4>
                         <ul style="list-style: none; padding: 0;">
                             ${poseData.benefits.map((benefit, index) => 
                                 `<li style="margin: 8px 0; padding: 8px 12px; background: rgba(255,255,255,0.8); border-radius: 8px; border-left: 4px solid ${poseData.color.split(',')[1].trim()}; animation: slideIn 0.5s ease-out ${index * 0.1}s both; box-shadow: 0 2px 4px rgba(0,0,0,0.1); color: #333; font-weight: 500;">${benefit}</li>`
@@ -636,7 +636,7 @@
 
 
     <div class="header">
-        <h2>🧘 Weekend Yoga Mode</h2>
+        <h2 style="padding-top: 15px">Weekend Yoga Mode</h2>
         <p style="font-size: 1.1em;">Practice yoga with real-time pose detection!</p>
     </div>
 
@@ -656,15 +656,15 @@
 
     <!-- Pose Buttons -->
     <div class="btn-box">
-        <button onclick="showAsana('T-Pose.png', 'tpose')" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);">🌟 T Pose</button>
-        <button onclick="showAsana('Virabhadrasana II.png', 'warrior2')" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: white; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(240, 147, 251, 0.4);">⚔️ Warrior II</button>
-        <button onclick="showAsana('Vrikshasana.png', 'tree')" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color: white; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(79, 172, 254, 0.4);">🌳 Tree Pose</button>
-        <button onclick="showAsana('Adho Mukha Svanasana.png', 'downwardDog')" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); color: white; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(67, 233, 123, 0.4);">🐕 Downward Dog</button>
-        <button onclick="showAsana('Uttanasana.png', 'uttanasana')" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); color: black; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(250, 112, 154, 0.4);">🌅 Forward Bend</button>
-        <button onclick="showAsana('Utkatasana.png', 'chair')" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); color: black; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(168, 237, 234, 0.4);">🪑 Chair Pose</button>
-        <button onclick="showAsana('Urdhva Hastasana.png', 'raisedHands')" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);">🙌 Raised Hands</button>
+        <button onclick="showAsana('T-Pose.png', 'tpose')" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); color: black; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);">T Pose</button>
+        <button onclick="showAsana('Virabhadrasana II.png', 'warrior2')" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); color: black; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(240, 147, 251, 0.4);">Virabhadrasana II</button>
+        <button onclick="showAsana('Vrikshasana.png', 'tree')" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); color: black; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(79, 172, 254, 0.4);">Vrikshasana</button>
+        <button onclick="showAsana('Adho Mukha Svanasana.png', 'downwardDog')" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); color: black; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(67, 233, 123, 0.4);">Adho Mukha Svanasana</button>
+        <button onclick="showAsana('Uttanasana.png', 'uttanasana')" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); color: black; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(250, 112, 154, 0.4);">Uttanasana</button>
+        <button onclick="showAsana('Utkatasana.png', 'chair')" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); color: black; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(168, 237, 234, 0.4);">Utkatasana</button>
+        <button onclick="showAsana('Urdhva Hastasana.png', 'raisedHands')" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); color: black; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);">Urdhva Hastasana</button>
         <br>
-        <button onclick="showAsana('ALL', '')" style="background: linear-gradient(135deg, #64748b 0%, #475569 100%); color: white; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(100, 116, 139, 0.4);">🧹 CLEAR</button>
+        <button onclick="showAsana('ALL', '')" style="background: llinear-gradient(135deg, #a8edea 0%, #fed6e3 100%); color: black; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(100, 116, 139, 0.4);">🧹 CLEAR</button>
     </div>
 
     <!-- Timer UI -->
@@ -682,7 +682,7 @@
     </div>
     
     <div style="text-align:center; color:var(--text-main); margin-top:20px; font-size:0.9em;">
-        <p>⚠️ Camera will be released when you return to home</p>
+        <!-- <p>⚠️ Camera will be released when you return to home</p> -->
     </div>
     <!-- FOOTER -->
     <footer>
@@ -690,7 +690,7 @@
             <p><strong>© 2025 Smart Health Monitor</strong></p>
         </div>
         <div class="footer-center">
-            <p><strong>Support:</strong> somavashista@gmail.com</p>
+            <p><strong>Support:</strong> support@shm.com</p>
         </div>
         <div class="footer-right">
             <p><strong>Team:</strong> Abhay Pratap | Abhijeet | Adyasha Biswal | Ritabrata Karmakar | Aryan Bakhda |

@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/png" href="{% static 'monitor/images/logo.png' %}">
+    <link rel="icon" type="image/png" href="{% static 'monitor/images/logo_nightmode.png' %}">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -294,7 +294,7 @@
         }
 
         .section p {
-           x color: var(--text-sub);
+           color: var(--text-sub);
             line-height: 1.5;
             font-size: 0.9em;
         }
@@ -350,10 +350,13 @@
             <a href="weekday.html">Weekday Mode</a>
             <a href="weekend.html">Weekend Mode</a>
             <a href="history.html">History</a> -->
-            <a href="{% url 'home_page' %}">Home</a>
-            <a href="{% url 'weekday_page' %}">Weekday Mode</a>
-            <a href="{% url 'weekend_page' %}">Weekend Mode</a>
-            <a href="{% url 'combined_history' %}">History</a>
+            <div class="nav-links">
+    <a href="{% url 'home_page' %}">Home</a>
+    <a href="{% url 'weekday_page' %}">Weekday Mode</a>
+    <a href="{% url 'weekend_page' %}">Weekend Mode</a>
+    <a href="{% url 'exam_page' %}">Exam Mode</a>
+    <a href="{% url 'combined_history' %}">History</a>
+</div>
 
             <div class="zen-toggle" onclick="toggleTheme()">
                 <span>Focus</span>

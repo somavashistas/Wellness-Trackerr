@@ -3,7 +3,7 @@
 <html>
 <head>
     <title>Weekend Yoga Mode</title>
-    <link rel="icon" type="image/png" href="{% static 'monitor/images/logo.png' %}">
+    <link rel="icon" type="image/png" href="{% static 'monitor/images/logo_nightmode.png' %}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -624,6 +624,7 @@
             <a href="{% url 'home_page' %}">Home</a>
             <a href="{% url 'weekday_page' %}">Weekday Mode</a>
             <a href="{% url 'weekend_page' %}">Weekend Mode</a>
+            <a href="{% url 'exam_page' %}">Exam Mode</a>
             <a href="{% url 'combined_history' %}#weekend">History</a>
 
             <div class="zen-toggle" onclick="toggleTheme()">
@@ -667,7 +668,7 @@
         <button onclick="showAsana('Utkatasana.png', 'chair')" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); color: black; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(168, 237, 234, 0.4);">Utkatasana</button>
         <button onclick="showAsana('Urdhva Hastasana.png', 'raisedHands')" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); color: black; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);">Urdhva Hastasana</button>
         <br>
-        <button onclick="showAsana('ALL', '')" style="background: llinear-gradient(135deg, #a8edea 0%, #fed6e3 100%); color: black; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(100, 116, 139, 0.4);">🧹 CLEAR</button>
+        <button onclick="showAsana('ALL', '')" style="background: #ffffff; color: black; border: none; padding: 12px 20px; border-radius: 25px; margin: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(100, 116, 139, 0.4);">🧹 CLEAR</button>
     </div>
 
     <!-- Timer UI -->

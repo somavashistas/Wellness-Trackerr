@@ -4,7 +4,7 @@
 <html>
 <head>
     <title>Weekday Mode</title>
-    <link rel="icon" type="image/png" href="{% static 'monitor/images/logo.png' %}">
+    <link rel="icon" type="image/png" href="{% static 'monitor/images/logo_nightmode.png' %}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -413,6 +413,7 @@
             <a href="{% url 'home_page' %}">Home</a>
             <a href="{% url 'weekday_page' %}">Weekday Mode</a>
             <a href="{% url 'weekend_page' %}">Weekend Mode</a>
+            <a href="{% url 'exam_page' %}">Exam Mode</a>
             <a href="{% url 'combined_history' %}#weekday">History</a>
 
             <div class="zen-toggle" onclick="toggleTheme()">
